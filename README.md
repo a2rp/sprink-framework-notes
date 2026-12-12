@@ -45,7 +45,7 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 | 14 | [Spring MVC architecture and setup](chapters/14-spring-mvc-architecture-and-setup.md) | Complete |
 | 15 | [MVC controllers, routes, and request data](chapters/15-mvc-controllers-routes-and-request-data.md) | Complete |
 | 16 | [HTTP message conversion and JSON](chapters/16-http-message-conversion-and-json.md) | Complete |
-| 17 | [Form handling, validation, and view models](chapters/17-form-handling-validation-and-view-models.md) | Planned |
+| 17 | [Form handling, validation, and view models](chapters/17-form-handling-validation-and-view-models.md) | Complete |
 | 18 | [Exception handling, interceptors, and filters](chapters/18-exception-handling-interceptors-and-filters.md) | Planned |
 | 19 | [REST API design with Spring MVC](chapters/19-rest-api-design-with-spring-mvc.md) | Planned |
 | 20 | [Async processing, scheduling, and events](chapters/20-async-processing-scheduling-and-events.md) | Planned |
