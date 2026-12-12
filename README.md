@@ -38,7 +38,7 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 | 07 | [Resources, events, and internationalization](chapters/07-resources-events-and-internationalization.md) | Complete |
 | 08 | [SpEL and type conversion](chapters/08-spel-and-type-conversion.md) | Complete |
 | 09 | [AOP, proxies, advice, and pointcuts](chapters/09-aop-proxies-advice-and-pointcuts.md) | Complete |
-| 10 | [Validation, data binding, and formatting](chapters/10-validation-data-binding-and-formatting.md) | Planned |
+| 10 | [Validation, data binding, and formatting](chapters/10-validation-data-binding-and-formatting.md) | Complete |
 | 11 | [Spring JDBC and data access](chapters/11-spring-jdbc-and-data-access.md) | Planned |
 | 12 | [ORM, JPA, and Hibernate integration](chapters/12-orm-jpa-and-hibernate-integration.md) | Planned |
 | 13 | [Transaction management and consistency](chapters/13-transaction-management-and-consistency.md) | Planned |
