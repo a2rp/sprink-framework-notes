@@ -57,9 +57,11 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 | 26 | [Performance, caching, and resource management](chapters/26-performance-caching-and-resource-management.md) | Complete |
 | 27 | [Configuration, logging, and production readiness](chapters/27-configuration-logging-and-production-readiness.md) | Complete |
 | 28 | [Capstone and practice challenges](chapters/28-capstone-and-practice-challenges.md) | Complete |
-| 29 | [Glossary, troubleshooting, and learning path](chapters/29-glossary-troubleshooting-and-learning-path.md) | Planned |
+| 29 | [Glossary, troubleshooting, and learning path](chapters/29-glossary-troubleshooting-and-learning-path.md) | Complete |
 
-“Complete” means the chapter currently has explanations, runnable or clearly scoped examples, exercises with answers, and a challenge with a worked solution. Planned chapters are empty placeholders until their turn in the course sequence.
+“Complete” means the chapter has explanations, runnable or clearly scoped examples, exercises with answers, and a challenge with a worked solution. During authoring, “Planned” indicated an empty placeholder waiting for its turn in the sequence.
+
+**Course status: all 30 chapters are complete.** Each chapter contains beginner-oriented explanations, examples, practice with answers, and a worked challenge. Review README and chapter contents against your selected Spring/Java versions before applying examples to a real deployment.
 
 ## What you will be able to do
 
