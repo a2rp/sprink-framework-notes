@@ -33,7 +33,7 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 | 02 | [IoC container and application context](chapters/02-ioc-container-and-application-context.md) | Complete |
 | 03 | [Beans, configuration, and lifecycle](chapters/03-beans-configuration-and-lifecycle.md) | Complete |
 | 04 | [Dependency injection and autowiring](chapters/04-dependency-injection-and-autowiring.md) | Complete |
-| 05 | [Component scanning and bean scopes](chapters/05-component-scanning-and-bean-scopes.md) | Planned |
+| 05 | [Component scanning and bean scopes](chapters/05-component-scanning-and-bean-scopes.md) | Complete |
 | 06 | [Environment, properties, and profiles](chapters/06-environment-properties-and-profiles.md) | Planned |
 | 07 | [Resources, events, and internationalization](chapters/07-resources-events-and-internationalization.md) | Planned |
 | 08 | [SpEL and type conversion](chapters/08-spel-and-type-conversion.md) | Planned |
