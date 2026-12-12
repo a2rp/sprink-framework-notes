@@ -50,7 +50,7 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 | 19 | [REST API design with Spring MVC](chapters/19-rest-api-design-with-spring-mvc.md) | Complete |
 | 20 | [Async processing, scheduling, and events](chapters/20-async-processing-scheduling-and-events.md) | Complete |
 | 21 | [WebSocket and STOMP messaging](chapters/21-websocket-and-stomp-messaging.md) | Complete |
-| 22 | [Spring WebFlux and reactive foundations](chapters/22-spring-webflux-and-reactive-foundations.md) | Planned |
+| 22 | [Spring WebFlux and reactive foundations](chapters/22-spring-webflux-and-reactive-foundations.md) | Complete |
 | 23 | [HTTP clients and service integration](chapters/23-http-clients-and-service-integration.md) | Planned |
 | 24 | [Testing Spring Core and MVC applications](chapters/24-testing-spring-core-and-mvc-applications.md) | Planned |
 | 25 | [Security integration and application boundaries](chapters/25-security-integration-and-application-boundaries.md) | Planned |
