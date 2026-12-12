@@ -52,7 +52,7 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 | 21 | [WebSocket and STOMP messaging](chapters/21-websocket-and-stomp-messaging.md) | Complete |
 | 22 | [Spring WebFlux and reactive foundations](chapters/22-spring-webflux-and-reactive-foundations.md) | Complete |
 | 23 | [HTTP clients and service integration](chapters/23-http-clients-and-service-integration.md) | Complete |
-| 24 | [Testing Spring Core and MVC applications](chapters/24-testing-spring-core-and-mvc-applications.md) | Planned |
+| 24 | [Testing Spring Core and MVC applications](chapters/24-testing-spring-core-and-mvc-applications.md) | Complete |
 | 25 | [Security integration and application boundaries](chapters/25-security-integration-and-application-boundaries.md) | Planned |
 | 26 | [Performance, caching, and resource management](chapters/26-performance-caching-and-resource-management.md) | Planned |
 | 27 | [Configuration, logging, and production readiness](chapters/27-configuration-logging-and-production-readiness.md) | Planned |
