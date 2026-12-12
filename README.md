@@ -55,7 +55,7 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 | 24 | [Testing Spring Core and MVC applications](chapters/24-testing-spring-core-and-mvc-applications.md) | Complete |
 | 25 | [Security integration and application boundaries](chapters/25-security-integration-and-application-boundaries.md) | Complete |
 | 26 | [Performance, caching, and resource management](chapters/26-performance-caching-and-resource-management.md) | Complete |
-| 27 | [Configuration, logging, and production readiness](chapters/27-configuration-logging-and-production-readiness.md) | Planned |
+| 27 | [Configuration, logging, and production readiness](chapters/27-configuration-logging-and-production-readiness.md) | Complete |
 | 28 | [Capstone and practice challenges](chapters/28-capstone-and-practice-challenges.md) | Planned |
 | 29 | [Glossary, troubleshooting, and learning path](chapters/29-glossary-troubleshooting-and-learning-path.md) | Planned |
 
