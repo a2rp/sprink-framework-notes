@@ -35,7 +35,7 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 | 04 | [Dependency injection and autowiring](chapters/04-dependency-injection-and-autowiring.md) | Complete |
 | 05 | [Component scanning and bean scopes](chapters/05-component-scanning-and-bean-scopes.md) | Complete |
 | 06 | [Environment, properties, and profiles](chapters/06-environment-properties-and-profiles.md) | Complete |
-| 07 | [Resources, events, and internationalization](chapters/07-resources-events-and-internationalization.md) | Planned |
+| 07 | [Resources, events, and internationalization](chapters/07-resources-events-and-internationalization.md) | Complete |
 | 08 | [SpEL and type conversion](chapters/08-spel-and-type-conversion.md) | Planned |
 | 09 | [AOP, proxies, advice, and pointcuts](chapters/09-aop-proxies-advice-and-pointcuts.md) | Planned |
 | 10 | [Validation, data binding, and formatting](chapters/10-validation-data-binding-and-formatting.md) | Planned |
