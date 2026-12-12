@@ -40,7 +40,7 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 | 09 | [AOP, proxies, advice, and pointcuts](chapters/09-aop-proxies-advice-and-pointcuts.md) | Complete |
 | 10 | [Validation, data binding, and formatting](chapters/10-validation-data-binding-and-formatting.md) | Complete |
 | 11 | [Spring JDBC and data access](chapters/11-spring-jdbc-and-data-access.md) | Complete |
-| 12 | [ORM, JPA, and Hibernate integration](chapters/12-orm-jpa-and-hibernate-integration.md) | Planned |
+| 12 | [ORM, JPA, and Hibernate integration](chapters/12-orm-jpa-and-hibernate-integration.md) | Complete |
 | 13 | [Transaction management and consistency](chapters/13-transaction-management-and-consistency.md) | Planned |
 | 14 | [Spring MVC architecture and setup](chapters/14-spring-mvc-architecture-and-setup.md) | Planned |
 | 15 | [MVC controllers, routes, and request data](chapters/15-mvc-controllers-routes-and-request-data.md) | Planned |
