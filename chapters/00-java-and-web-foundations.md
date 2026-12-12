@@ -289,3 +289,10 @@ The service does not know how the repository stores data. This is the key idea t
 - HTTP clients send requests; servers return status codes, headers, and optional bodies.
 - JSON is a data format, while an API defines the meaning and stability of its fields.
 - The simplest Spring learning examples are still Java applications with explicit object responsibilities.
+
+## Further reading
+
+- [Dev.java learning paths](https://dev.java/learn/) - official Java language and platform learning material.
+- [MDN: An overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview) - an accessible guide to requests, responses, and web communication.
+- [Apache Maven guides](https://maven.apache.org/guides/) - official guides for Maven project and build fundamentals.
+
