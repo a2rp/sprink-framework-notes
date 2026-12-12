@@ -48,7 +48,7 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 | 17 | [Form handling, validation, and view models](chapters/17-form-handling-validation-and-view-models.md) | Complete |
 | 18 | [Exception handling, interceptors, and filters](chapters/18-exception-handling-interceptors-and-filters.md) | Complete |
 | 19 | [REST API design with Spring MVC](chapters/19-rest-api-design-with-spring-mvc.md) | Complete |
-| 20 | [Async processing, scheduling, and events](chapters/20-async-processing-scheduling-and-events.md) | Planned |
+| 20 | [Async processing, scheduling, and events](chapters/20-async-processing-scheduling-and-events.md) | Complete |
 | 21 | [WebSocket and STOMP messaging](chapters/21-websocket-and-stomp-messaging.md) | Planned |
 | 22 | [Spring WebFlux and reactive foundations](chapters/22-spring-webflux-and-reactive-foundations.md) | Planned |
 | 23 | [HTTP clients and service integration](chapters/23-http-clients-and-service-integration.md) | Planned |
