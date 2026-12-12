@@ -29,7 +29,7 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 | Chapter | Subject | Status |
 |---|---|---|
 | 00 | [Java and web foundations](chapters/00-java-and-web-foundations.md) | Complete |
-| 01 | [Spring Framework overview and architecture](chapters/01-spring-framework-overview-and-architecture.md) | Planned |
+| 01 | [Spring Framework overview and architecture](chapters/01-spring-framework-overview-and-architecture.md) | Complete |
 | 02 | [IoC container and application context](chapters/02-ioc-container-and-application-context.md) | Planned |
 | 03 | [Beans, configuration, and lifecycle](chapters/03-beans-configuration-and-lifecycle.md) | Planned |
 | 04 | [Dependency injection and autowiring](chapters/04-dependency-injection-and-autowiring.md) | Planned |
